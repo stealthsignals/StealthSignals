@@ -1,6 +1,6 @@
 {
-  "generated_at": "02:19 AM PST",
-  "date": "2026-12-01",
+  "generated_at": "03:33 AM PST",
+  "date": "2026-12-02",
   "symbol": "IWM",
   "source": "Polygon (Massive)",
   "current_price": 256.61,
@@ -17,8 +17,8 @@
   "equal_lows": [],
   "five_dh": 276.54,
   "five_dl": 256.32,
-  "pwh": 265.85,
-  "pwl": 256.32,
+  "pwh": 283.79,
+  "pwl": 274.67,
   "level_scanner": {
     "PMH": {
       "value": null,
@@ -63,22 +63,22 @@
       "eq": "\u2014"
     },
     "PWH": {
-      "value": 265.85,
+      "value": 283.79,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     },
     "PWL": {
-      "value": 256.32,
+      "value": 274.67,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     }
   },
   "cliff_edge": {
-    "puts_cliff": true,
+    "puts_cliff": false,
     "calls_cliff": false,
-    "flag": "\u26a1\u26a1 PUTS CLIFF EDGE \u2014 5DL 256.32 = PWL 256.32 (diff 0.0)"
+    "flag": "No cliff edge"
   },
   "open_air": {
     "levels_above": [
@@ -87,12 +87,16 @@
         265.85
       ],
       [
-        "PWH",
-        265.85
+        "PWL",
+        274.67
       ],
       [
         "5DH",
         276.54
+      ],
+      [
+        "PWH",
+        283.79
       ]
     ],
     "levels_below": [
@@ -103,13 +107,9 @@
       [
         "5DL",
         256.32
-      ],
-      [
-        "PWL",
-        256.32
       ]
     ],
-    "max_gap_above": 10.69,
+    "max_gap_above": 8.82,
     "max_gap_below": 7.0,
     "runway_calls": "WIDE OPEN \u26a1 (3.00+)",
     "runway_puts": "WIDE OPEN \u26a1 (3.00+)"
