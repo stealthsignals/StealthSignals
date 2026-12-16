@@ -1,5 +1,5 @@
 {
-  "generated_at": "10:56 PM PST",
+  "generated_at": "01:22 AM PST",
   "date": "2026-12-16",
   "symbol": "IWM",
   "source": "Polygon (Massive)",
@@ -17,7 +17,7 @@
   "equal_lows": [],
   "five_dh": 278.25,
   "five_dl": 270.89,
-  "pwh": 278.25,
+  "pwh": 275.58,
   "pwl": 270.89,
   "level_scanner": {
     "PMH": {
@@ -63,7 +63,7 @@
       "eq": "\u2014"
     },
     "PWH": {
-      "value": 278.25,
+      "value": 275.58,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
@@ -77,8 +77,8 @@
   },
   "cliff_edge": {
     "puts_cliff": true,
-    "calls_cliff": true,
-    "flag": "\u26a1\u26a1 PUTS CLIFF EDGE \u2014 5DL 270.89 = PWL 270.89 (diff 0.0) | \u26a1 CALLS CLIFF EDGE \u2014 5DH 278.25 = PWH 278.25 (diff 0.0)"
+    "calls_cliff": false,
+    "flag": "\u26a1\u26a1 PUTS CLIFF EDGE \u2014 5DL 270.89 = PWL 270.89 (diff 0.0)"
   },
   "open_air": {
     "levels_above": [
@@ -87,11 +87,11 @@
         275.58
       ],
       [
-        "5DH",
-        278.25
+        "PWH",
+        275.58
       ],
       [
-        "PWH",
+        "5DH",
         278.25
       ]
     ],
