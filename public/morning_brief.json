@@ -1,24 +1,24 @@
 {
-  "generated_at": "11:41 AM PST",
-  "date": "2026-12-25",
+  "generated_at": "03:11 PM PST",
+  "date": "2026-12-28",
   "symbol": "IWM",
   "source": "Polygon (Massive)",
-  "current_price": 258.54,
-  "prior_close": 258.54,
-  "open": 257.23,
-  "gap": "Down -1.31",
-  "gap_amount": -1.31,
-  "position": "MID (PMH 2.18, PML 1.78)",
-  "pm_range": "Wide 3.96",
-  "fvg_zone": "258.54\u2013259.41 (above open)",
+  "current_price": 266.81,
+  "prior_close": 266.81,
+  "open": 264.36,
+  "gap": "Down -2.45",
+  "gap_amount": -2.45,
+  "position": "NEAR PML (0.59 away)",
+  "pm_range": "Wide 4.48",
+  "fvg_zone": "266.81\u2013268.25 (above open)",
   "premarket_bars": 0,
   "sweep_warning": "None detected",
   "equal_highs": [],
   "equal_lows": [],
-  "five_dh": 270.51,
+  "five_dh": 268.25,
   "five_dl": 255.45,
-  "pwh": 266.02,
-  "pwl": 255.45,
+  "pwh": 268.25,
+  "pwl": 260.26,
   "level_scanner": {
     "PMH": {
       "value": null,
@@ -33,25 +33,25 @@
       "eq": "\u2014"
     },
     "PDH": {
-      "value": 259.41,
+      "value": 268.25,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     },
     "PDL": {
-      "value": 255.45,
+      "value": 263.77,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     },
     "PDO": {
-      "value": 257.23,
+      "value": 264.36,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     },
     "5DH": {
-      "value": 270.51,
+      "value": 268.25,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
@@ -63,56 +63,56 @@
       "eq": "\u2014"
     },
     "PWH": {
-      "value": 266.02,
+      "value": 268.25,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     },
     "PWL": {
-      "value": 255.45,
+      "value": 260.26,
       "tested": 0,
       "status": "\u2014",
       "eq": "\u2014"
     }
   },
   "cliff_edge": {
-    "puts_cliff": true,
-    "calls_cliff": false,
-    "flag": "\u26a1\u26a1 PUTS CLIFF EDGE \u2014 5DL 255.45 = PWL 255.45 (diff 0.0)"
+    "puts_cliff": false,
+    "calls_cliff": true,
+    "flag": "\u26a1 CALLS CLIFF EDGE \u2014 5DH 268.25 = PWH 268.25 (diff 0.0)"
   },
   "open_air": {
     "levels_above": [
       [
         "PDH",
-        259.41
-      ],
-      [
-        "PWH",
-        266.02
+        268.25
       ],
       [
         "5DH",
-        270.51
+        268.25
+      ],
+      [
+        "PWH",
+        268.25
       ]
     ],
     "levels_below": [
       [
         "PDL",
-        255.45
+        263.77
+      ],
+      [
+        "PWL",
+        260.26
       ],
       [
         "5DL",
         255.45
-      ],
-      [
-        "PWL",
-        255.45
       ]
     ],
-    "max_gap_above": 6.61,
-    "max_gap_below": 1.78,
+    "max_gap_above": 3.89,
+    "max_gap_below": 4.81,
     "runway_calls": "WIDE OPEN \u26a1 (3.00+)",
-    "runway_puts": "MODERATE (1.50-2.99)"
+    "runway_puts": "WIDE OPEN \u26a1 (3.00+)"
   },
   "gex": {
     "flip_level": 251.5,
@@ -120,79 +120,73 @@
     "call_walls": [
       {
         "strike": 267.0,
-        "gex": 5.8,
+        "gex": 12.7,
         "label": "hard_exit",
         "is_king": false
       },
       {
         "strike": 269.0,
-        "gex": 4.8,
-        "label": "weak",
+        "gex": 8.9,
+        "label": "hard_exit",
         "is_king": false
       },
       {
         "strike": 270.0,
-        "gex": 3.9,
-        "label": "weak",
+        "gex": 6.3,
+        "label": "hard_exit",
+        "is_king": false
+      },
+      {
+        "strike": 268.0,
+        "gex": 5.6,
+        "label": "hard_exit",
         "is_king": false
       },
       {
         "strike": 271.0,
-        "gex": 1.7,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 273.0,
-        "gex": 1.1,
+        "gex": 1.9,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 272.0,
-        "gex": 1.1,
+        "gex": 0.7,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 268.0,
-        "gex": 0.8,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 275.0,
-        "gex": 0.5,
+        "strike": 273.0,
+        "gex": 0.6,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 274.0,
-        "gex": 0.4,
+        "gex": 0.5,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 275.0,
+        "gex": 0.3,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 262.0,
+        "gex": 0.2,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 276.0,
-        "gex": 0.4,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 277.0,
         "gex": 0.1,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 252.0,
-        "gex": 0.1,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 279.0,
-        "gex": 0.1,
+        "strike": 255.0,
+        "gex": 0.0,
         "label": "weak",
         "is_king": false
       },
@@ -203,19 +197,7 @@
         "is_king": false
       },
       {
-        "strike": 278.0,
-        "gex": 0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 253.0,
-        "gex": 0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 255.0,
+        "strike": 279.0,
         "gex": 0.0,
         "label": "weak",
         "is_king": false
@@ -227,13 +209,31 @@
         "is_king": false
       },
       {
+        "strike": 252.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 277.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 278.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
         "strike": 272.5,
         "gex": 0.0,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 259.0,
+        "strike": 253.0,
         "gex": 0.0,
         "label": "weak",
         "is_king": false
@@ -245,13 +245,37 @@
         "is_king": false
       },
       {
+        "strike": 294.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 282.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
         "strike": 290.0,
         "gex": 0.0,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 294.0,
+        "strike": 235.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 284.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 225.0,
         "gex": 0.0,
         "label": "weak",
         "is_king": false
@@ -273,42 +297,42 @@
         "gex": 0.0,
         "label": "weak",
         "is_king": false
+      },
+      {
+        "strike": 305.0,
+        "gex": 0.0,
+        "label": "weak",
+        "is_king": false
       }
     ],
     "king_nodes": [
       {
-        "strike": 265.0,
-        "gex": -1.9,
+        "strike": 266.0,
+        "gex": -4.4,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 266.0,
-        "gex": -1.6,
+        "strike": 265.0,
+        "gex": -3.0,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 264.0,
-        "gex": -1.5,
+        "gex": -1.4,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 263.0,
-        "gex": -0.8,
+        "gex": -0.9,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 261.0,
-        "gex": -0.1,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 262.0,
-        "gex": -0.1,
+        "gex": -0.2,
         "label": "weak",
         "is_king": false
       },
@@ -319,19 +343,25 @@
         "is_king": false
       },
       {
-        "strike": 256.0,
-        "gex": -0.0,
+        "strike": 259.0,
+        "gex": -0.1,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 258.0,
-        "gex": -0.0,
+        "gex": -0.1,
         "label": "weak",
         "is_king": false
       },
       {
         "strike": 254.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 256.0,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
@@ -355,43 +385,7 @@
         "is_king": false
       },
       {
-        "strike": 240.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
         "strike": 247.5,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 242.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 249.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 248.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 244.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 230.0,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
@@ -403,7 +397,37 @@
         "is_king": false
       },
       {
+        "strike": 242.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 248.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 249.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
         "strike": 246.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 240.0,
+        "gex": -0.0,
+        "label": "weak",
+        "is_king": false
+      },
+      {
+        "strike": 244.0,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
@@ -427,13 +451,13 @@
         "is_king": false
       },
       {
-        "strike": 241.0,
+        "strike": 230.0,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
       },
       {
-        "strike": 225.0,
+        "strike": 232.5,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
@@ -445,13 +469,7 @@
         "is_king": false
       },
       {
-        "strike": 235.0,
-        "gex": -0.0,
-        "label": "weak",
-        "is_king": false
-      },
-      {
-        "strike": 232.5,
+        "strike": 241.0,
         "gex": -0.0,
         "label": "weak",
         "is_king": false
@@ -464,8 +482,8 @@
       }
     ],
     "magnet": {
-      "strike": 265.0,
-      "gex": -1.9
+      "strike": 266.0,
+      "gex": -4.4
     },
     "king_threshold_m": 15.0,
     "source": "yfinance",
